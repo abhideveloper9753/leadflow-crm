@@ -272,7 +272,7 @@ All endpoints require `Authorization: Bearer <token>` except registration, login
 
 ## Author
 
-**Sukanya Rana** - [GitHub](https://github.com/Sukanya1103) | [LinkedIn](https://www.linkedin.com/in/sukanya-rana-719832345)
+**Abhi Gautam** - [GitHub](https://github.com/abhideveloper9753) | [LinkedIn](https://www.linkedin.com/in/abhi-gautam-246260257/)
 
 ---
 
